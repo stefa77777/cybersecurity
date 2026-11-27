@@ -160,5 +160,5 @@ La auditoría abarca la totalidad del programa de seguridad de Botium Toys, eval
    * Asegurar físicamente los equipos de red mediante gabinetes con cerradura y verificar los sistemas contra incendios.
 
 3. **Fase 3 — Mediano Plazo (90+ días | Gobernanza Continua):**
-   * Planificar la migración o retiro de los sistemas heredados (*legacy*) que actualmente dependen de monitoreo manual (`R-05`).
+   * Planificar en este caso la migración o retiro de los sistemas heredados (*legacy*) que actualmente dependen de monitoreo manual (`R-05`).
    * Consolidar el inventario centralizado (`R-01`) y realizar auditorías periódicas alineadas con **NIST CSF** y **SOC 2**, justificando la contratación de personal especializado en seguridad y cumplimiento.
